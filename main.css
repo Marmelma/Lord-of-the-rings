@@ -1,0 +1,77 @@
+*,
+*::after,
+*::before{
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+body{
+    // <weight>: Use a value from 400 to 900
+    // <uniquifier>: Use a unique and descriptive class name
+
+.playfair-display-<uniquifier> {
+  font-family: "Playfair Display", serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+p {
+  text-indent: 2em;
+}
+
+
+    background-image: url(ВЛАСТЕЛИН\ КОЛЕЦ\ ПЛАКАТ_фон_Монтажная\ область\ 1\ copy.jpg);
+}
+
+
+
+.wrapper{
+    max-width: 1280px;
+    margin: 60px auto -70px auto;
+    list-style-position: inside;
+}
+
+/* .wrapper nav ul{
+    list-style: none;
+} */
+
+img{
+    width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+h7,
+h8,
+h9,
+h10,
+h11,
+h12,
+h13,
+.h1{
+    font-size: 32px;
+    margin: 25px;
+}
+ a{
+    color: brown;
+    font-size: 22px;
+    text-transform: uppercase;
+    text-decoration: none;
+    margin: 5px;
+}
+
+
+a:hover{
+     color: rgb(93, 183, 228);
+     font-size: 22px;
+     text-transform: capitalize;
+     text-decoration-line: underline;
+     margin: 5px;
+
+ }
